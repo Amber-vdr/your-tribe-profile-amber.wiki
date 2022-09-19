@@ -8,4 +8,4 @@ Neem eens een kijkje door mijn wiki:
 * 🎮  [Testen](https://github.com/Amberhva/your-tribe-profile-amber/wiki/%F0%9F%8E%AE-Testen)
 
 Neem eens een kijkje door de applicatie:
-* 💻 [Code]()
+* 💻 [Code](https://github.com/Amberhva/your-tribe-profile-amber)
