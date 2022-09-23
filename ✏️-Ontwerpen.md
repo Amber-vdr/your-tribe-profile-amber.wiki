@@ -27,4 +27,6 @@ Dit is mijn definitieve ontwerp van mijn visitekaartje. Ik heb al enkele dingen 
 ![DefinitieveSchets_454x806](https://user-images.githubusercontent.com/112861033/189380441-eccf65fb-8ef3-40f6-907f-cd64fede4d29.jpeg)
 
 ### **Definitieve ontwerp**
-Mijn huidige ontwerp ziet er heel anders uit dan de schets die ik heb gemaakt. Ik vond dat ik het voor mezelf moeilijk had gemaakt, ook al had ik ervaring met HTML & CSS. Ik heb besloten om veel dingen weg te laten, en in mijn vrije tijd al mijn ideeën verder toe te passen op mijn visitekaartje.
+Mijn huidige ontwerp ziet er heel anders uit dan de schets die ik heb gemaakt. Ik vond dat ik het voor mezelf moeilijk had gemaakt, ook al had ik ervaring met HTML & CSS. Ik heb besloten om veel ideeën weg te laten, en in mijn vrije tijd al mijn ideeën verder toe te passen op mijn visitekaartje. Ook had ik recent in een college geleerd dat mobiel het belangrijkst is, daarvoor heb ik ook het huidige ontwerp gekozen. 
+
+![image](https://user-images.githubusercontent.com/112861033/191992042-b8491d25-f2e2-46ec-8a15-9740edaa7eaa.png)
