@@ -25,3 +25,6 @@ Nu werd het iets lastiger. Binnen een bepaalde tijd moest ik enkele verschillend
 Dit is mijn definitieve ontwerp van mijn visitekaartje. Ik heb al enkele dingen verteld over waarom ik voor bepaalde onderdelen heb gekozen. Wat misschien nog onduidelijk is, is waar komt de rest van de inhoud? Het vak was te klein, maar de rest van de inhoud komt onder het kopje 'Waarom DFND?'. 
 
 ![DefinitieveSchets_454x806](https://user-images.githubusercontent.com/112861033/189380441-eccf65fb-8ef3-40f6-907f-cd64fede4d29.jpeg)
+
+### **Definitieve ontwerp**
+Mijn huidige ontwerp ziet er heel anders uit dan de schets die ik heb gemaakt. Ik vond dat ik het voor mezelf moeilijk had gemaakt, ook al had ik ervaring met HTML & CSS. Ik heb besloten om veel dingen weg te laten, en in mijn vrije tijd al mijn ideeën verder toe te passen op mijn visitekaartje.
